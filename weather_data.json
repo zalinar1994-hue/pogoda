@@ -1,0 +1,20 @@
+[
+    {
+        "date": "2026-04-25",
+        "temperature": 11.0,
+        "description": "облачно с прояснениями",
+        "precipitation": true
+    },
+    {
+        "date": "2026-04-26",
+        "temperature": 15.0,
+        "description": "ясно",
+        "precipitation": false
+    },
+    {
+        "date": "2026-04-24",
+        "temperature": 9.0,
+        "description": "облачно",
+        "precipitation": true
+    }
+]

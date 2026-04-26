@@ -1,0 +1,15 @@
+# Byte-compiled files
+__pycache__/
+*.pyc
+
+# IDE settings (например, для VS Code)
+.vscode/
+.idea/
+
+# Файлы данных (чтобы не загружать пользовательские данные на GitHub)
+weather_data.json
+
+# Virtual environment
+venv/
+env/
+ENV/
